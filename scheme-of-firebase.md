@@ -47,6 +47,9 @@ jsだと以下のような感じ
 const ref = firebaseDb.ref(`/events/2018/5/25`)
 
 ref.push({a: 1}) // events/2018/5/25/<hashkey>/a/1　という形でDBに入る
+
+// 値取得
+const val = (await firebaseDb.ref(`events`).once('value')).val();
 ```
 
 ## 実際に入っていたデータ
