@@ -51,6 +51,10 @@ ref.push({a: 1}) // events/2018/5/25/<hashkey>/a/1　という形でDBに入る
 
 ## 実際に入っていたデータ
 
+テストしたい場合は，各自のfirebase realtime databaseに以下のJSONをインポートするといいかも
+
+テストだけなら [json-server](https://github.com/typicode/json-server)で良さそう
+
 ```
 {
   "events" : {
