@@ -58,7 +58,7 @@ const val = (await firebaseDb.ref(`events`).once('value')).val();
 
 テストだけなら [json-server](https://github.com/typicode/json-server)で良さそう
 
-```JSON
+```json
 {
   "events" : {
     "2018" : {
