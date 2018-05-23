@@ -1,7 +1,8 @@
 ## JSON scheme
 
-```
+```typescript
 type Event = {
+  "eventId": "string" // <- これがなかった
   "body" : "string",
   "date" : "string",
   "eventId" : "string",
