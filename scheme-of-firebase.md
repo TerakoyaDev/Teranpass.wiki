@@ -1,5 +1,38 @@
 ## JSON scheme
 
+```
+type Event = {
+  "body" : "string",
+  "date" : "string",
+  "eventId" : "string",
+  "location" : "string",
+  "participants" : User[],
+  "sponsor" : User, 
+  "title" : "string"
+}
+
+type User = {
+  "displayName" : "string",
+  "email" : "string",
+  "photoURL" : "string",
+  "uid" : "string"
+}
+
+{
+  "events" : {
+    "eventId" : Event[] // <- Array
+  },
+  "users" : {
+    "uid" : User,
+    "uid" : User   // <- Arrayではない
+  }
+}
+```
+
+***ちょっと雑すぎたので以下の記述は忘れてください***
+
+## JSON scheme
+
 ```typescript
 type Event = {
   "body" : "string",
