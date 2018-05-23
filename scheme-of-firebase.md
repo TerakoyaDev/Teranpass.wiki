@@ -2,7 +2,7 @@
 
 ```typescript
 type Event = {
-  "eventId": "string" // <- これがなかった
+  "eventId": "string" // <- これがなかった (いやそうじゃない)
   "body" : "string",
   "date" : "string",
   "eventId" : "string",
@@ -13,6 +13,7 @@ type Event = {
 }
 
 type User = {
+　　　　"joinEventList": Event[] // <- こうかな？
   "displayName" : "string",
   "email" : "string",
   "photoURL" : "string",
